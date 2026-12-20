@@ -1,4 +1,4 @@
-import { Injectable } from '@nestjs/common';
+import { Injectable, Logger, ServiceUnavailableException } from '@nestjs/common';
 import { ConfigService } from '@nestjs/config';
 import { ChatOllama } from '@langchain/ollama';
 import type { Runnable } from '@langchain/core/runnables';
@@ -21,9 +21,12 @@ const CONSIGNES = `Tu extrais les informations d'une offre de stage.
 
 @Injectable()
 export class AiService {
+  private readonly logger = new Logger(AiService.name);
+  private readonly delaiMs: number;
   private readonly extracteur: Runnable<BaseLanguageModelInput, ExtractionBrute>;
 
   constructor(config: ConfigService) {
+    this.delaiMs = Number(config.get('OLLAMA_TIMEOUT_MS', 120000));
     const modele = new ChatOllama({
       baseUrl: config.get<string>('OLLAMA_BASE_URL', 'http://localhost:11434'),
       model: config.get<string>('OLLAMA_MODEL', 'qwen2.5:7b'),
@@ -34,11 +37,22 @@ export class AiService {
     });
   }
 
-  async extraireOffre(texte: string): Promise<OffrePreRemplie> {
-    const brut = await this.extracteur.invoke([
-      ['system', CONSIGNES],
-      ['human', texte],
-    ]);
+    async extraireOffre(texte: string): Promise<OffrePreRemplie> {
+    let brut: ExtractionBrute;
+    try {
+      brut = await this.extracteur.invoke(
+        [
+          ['system', CONSIGNES],
+          ['human', texte],
+        ],
+        { timeout: this.delaiMs },
+      );
+    } catch (erreur) {
+      this.logger.error(`Échec de l'appel au LLM : ${(erreur as Error).message}`);
+      throw new ServiceUnavailableException(
+        "Le service d'IA est indisponible pour le moment. Réessaie dans un instant ou remplis le formulaire manuellement.",
+      );
+    }
     return normaliserExtraction(brut, texte);
   }
 }
