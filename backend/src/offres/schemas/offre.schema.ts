@@ -22,6 +22,12 @@ export class Offre {
 
   @Prop({ required: true })
   ville: string;
+
+    @Prop({ type: [String], default: [] })
+  competences: string[];
+
+  @Prop({ type: Date })
+  dateLimite?: Date;
 }
 
 export const OffreSchema = SchemaFactory.createForClass(Offre);

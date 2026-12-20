@@ -1,4 +1,4 @@
-import { IsString, IsIn, IsNotEmpty } from 'class-validator';
+import { IsString, IsIn, IsNotEmpty, IsOptional, IsArray, IsDateString } from 'class-validator';
 
 export class CreateOffreDto {
   @IsString()
@@ -22,4 +22,13 @@ export class CreateOffreDto {
   @IsString()
   @IsNotEmpty()
   ville: string;
+
+  @IsOptional()
+  @IsArray()
+  @IsString({ each: true })
+  competences?: string[];
+
+  @IsOptional()
+  @IsDateString()
+  dateLimite?: string;
 }
