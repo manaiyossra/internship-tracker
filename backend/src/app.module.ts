@@ -10,6 +10,7 @@ import { AuthModule } from './auth/auth.module';
 import { OffresModule } from './offres/offres.module';
 import { CandidaturesModule } from './candidatures/candidatures.module';
 import { StatsModule } from './stats/stats.module';
+import { AiModule } from './ai/ai.module';
 
 @Module({
   imports: [
@@ -32,6 +33,7 @@ import { StatsModule } from './stats/stats.module';
     OffresModule,
     CandidaturesModule,
     StatsModule,
+    AiModule,
   ],
   controllers: [AppController],
   providers: [
