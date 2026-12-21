@@ -19,6 +19,8 @@ export interface OffreInput {
   type: OffreType;
   duree: number;
   ville: string;
+  competences?: string[];
+  dateLimite?: string;
 }
 
 export async function createOffre(data: OffreInput): Promise<Offre> {

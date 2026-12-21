@@ -23,6 +23,8 @@ export interface Offre {
   type: OffreType;
   duree: number;
   ville: string;
+  competences?: string[];
+  dateLimite?: string;
   createdAt: string;
   updatedAt: string;
 }
@@ -52,4 +54,15 @@ export interface OffresFilters {
   ville?: string;
   page?: number;
   limit?: number;
+}
+
+export interface OffrePreRemplie {
+  titre: string;
+  entreprise: string | null;
+  description: string;
+  type: OffreType;
+  duree: number | null;
+  ville: string | null;
+  competences: string[];
+  dateLimite: string | null;
 }
