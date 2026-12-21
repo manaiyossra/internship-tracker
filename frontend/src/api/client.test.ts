@@ -11,14 +11,12 @@ describe('api/client', () => {
 
   it("ajoute l'en-tête Authorization si un token est présent", () => {
     localStorage.setItem('token', 'mon-token');
-    // eslint-disable-next-line @typescript-eslint/no-explicit-any
     const handler = (apiClient.interceptors.request as any).handlers[0].fulfilled;
     const config = handler({ headers: {} });
     expect(config.headers.Authorization).toBe('Bearer mon-token');
   });
 
   it("n'ajoute pas l'en-tête Authorization si aucun token n'est présent", () => {
-    // eslint-disable-next-line @typescript-eslint/no-explicit-any
     const handler = (apiClient.interceptors.request as any).handlers[0].fulfilled;
     const config = handler({ headers: {} });
     expect(config.headers.Authorization).toBeUndefined();

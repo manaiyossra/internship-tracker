@@ -31,3 +31,6 @@ dist-ssr
 /playwright/.auth/
 
 .env.test
+
+# Rapports de couverture de tests (générés par vitest --coverage)
+coverage
