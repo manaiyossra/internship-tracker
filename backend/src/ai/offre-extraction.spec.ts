@@ -12,7 +12,7 @@ const reponseLLM: ExtractionBrute = {
   date_limite: '2027-01-10',
 };
 
-const texte = 'Texte complet de l’offre collée par l’admin';
+const texte = 'Stage PFE de 6 mois chez Sofrecom à Tunis, en présentiel.';
 
 describe('normaliserExtraction', () => {
   it('renomme les champs vers ceux du modèle Offre et garde le texte comme description', () => {
@@ -48,5 +48,27 @@ describe('normaliserExtraction', () => {
     );
     expect(resultat.entreprise).toBeNull();
     expect(resultat.ville).toBeNull();
+  });
+
+    it('garde la ville et l’entreprise quand elles apparaissent dans le texte', () => {
+    const resultat = normaliserExtraction(reponseLLM, texte);
+    expect(resultat.entreprise).toBe('Sofrecom');
+    expect(resultat.ville).toBe('Tunis');
+  });
+
+  it('met à null une ville inventée : "Tunis" n’apparaît pas dans "Tunisia" (cas réel, offre 05)', () => {
+    const resultat = normaliserExtraction(
+      { ...reponseLLM, ville: 'Tunis' },
+      'Medius Tunisia is offering a 6-month internship.',
+    );
+    expect(resultat.ville).toBeNull();
+  });
+
+  it('gère les caractères spéciaux du nom d’entreprise (cas réel : HUBER+SUHNER)', () => {
+    const resultat = normaliserExtraction(
+      { ...reponseLLM, entreprise: 'HUBER+SUHNER' },
+      'HUBER+SUHNER is part of the vital infrastructure.',
+    );
+    expect(resultat.entreprise).toBe('HUBER+SUHNER');
   });
 });

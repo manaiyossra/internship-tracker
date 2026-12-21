@@ -33,8 +33,8 @@ describe('AiService', () => {
       date_limite: null,
     });
 
-    const resultat = await service.extraireOffre('Une offre');
-
+    const resultat = await service.extraireOffre('Stage PFE chez Vermeg à Tunis');
+    
     expect(resultat.entreprise).toBe('Vermeg');
     expect(resultat.duree).toBeNull(); // 4 mois -> null grâce à la normalisation
   });

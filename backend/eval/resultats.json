@@ -1,15 +1,15 @@
 {
-  "date": "2026-12-21T15:35:09.371Z",
+  "date": "2026-12-21T16:42:20.336Z",
   "resume": {
-    "champsCorrects": "51/54",
-    "exactitude": "94 %",
+    "champsCorrects": "52/54",
+    "exactitude": "96 %",
     "rappelCompetences": "74 %",
-    "tempsMoyen": "20 s"
+    "tempsMoyen": "26 s"
   },
   "detail": [
     {
       "offre": "01",
-      "temps (s)": 40,
+      "temps (s)": 48,
       "entreprise": "OK",
       "ville": "OK",
       "type": "—",
@@ -19,7 +19,7 @@
     },
     {
       "offre": "02",
-      "temps (s)": 23,
+      "temps (s)": 31,
       "entreprise": "OK",
       "ville": "OK",
       "type": "OK",
@@ -29,7 +29,7 @@
     },
     {
       "offre": "03",
-      "temps (s)": 12,
+      "temps (s)": 15,
       "entreprise": "OK",
       "ville": "OK",
       "type": "—",
@@ -39,7 +39,7 @@
     },
     {
       "offre": "04",
-      "temps (s)": 14,
+      "temps (s)": 17,
       "entreprise": "KO (null)",
       "ville": "OK",
       "type": "—",
@@ -49,9 +49,9 @@
     },
     {
       "offre": "05",
-      "temps (s)": 19,
+      "temps (s)": 26,
       "entreprise": "OK",
-      "ville": "KO (\"Tunis\")",
+      "ville": "OK",
       "type": "—",
       "duree": "OK",
       "dateLimite": "OK",
@@ -59,7 +59,7 @@
     },
     {
       "offre": "06",
-      "temps (s)": 15,
+      "temps (s)": 18,
       "entreprise": "OK",
       "ville": "OK",
       "type": "—",
@@ -69,7 +69,7 @@
     },
     {
       "offre": "07",
-      "temps (s)": 33,
+      "temps (s)": 45,
       "entreprise": "OK",
       "ville": "OK",
       "type": "OK",
@@ -79,7 +79,7 @@
     },
     {
       "offre": "08",
-      "temps (s)": 17,
+      "temps (s)": 21,
       "entreprise": "OK",
       "ville": "OK",
       "type": "KO (\"presentiel\")",
@@ -89,7 +89,7 @@
     },
     {
       "offre": "09",
-      "temps (s)": 29,
+      "temps (s)": 38,
       "entreprise": "OK",
       "ville": "OK",
       "type": "OK",
@@ -99,7 +99,7 @@
     },
     {
       "offre": "10",
-      "temps (s)": 13,
+      "temps (s)": 16,
       "entreprise": "OK",
       "ville": "OK",
       "type": "OK",
@@ -109,7 +109,7 @@
     },
     {
       "offre": "11",
-      "temps (s)": 16,
+      "temps (s)": 18,
       "entreprise": "OK",
       "ville": "OK",
       "type": "OK",
@@ -119,7 +119,7 @@
     },
     {
       "offre": "12",
-      "temps (s)": 15,
+      "temps (s)": 18,
       "entreprise": "OK",
       "ville": "OK",
       "type": "OK",

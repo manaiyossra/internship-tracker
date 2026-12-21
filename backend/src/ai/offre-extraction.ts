@@ -36,6 +36,32 @@ function texteOuNull(valeur: string | null): string | null {
   return VALEURS_VIDES.includes(nettoye.toLowerCase()) ? null : nettoye;
 }
 
+// Minuscules, sans accents, espaces simplifiés : "Tunis - Lac III" et "tunis" deviennent comparables
+function pourRecherche(texte: string): string {
+  return texte
+    .toLowerCase()
+    .normalize('NFD')
+    .replace(/[\u0300-\u036f]/g, '')
+    .replace(/\s+/g, ' ');
+}
+
+// Protège les caractères spéciaux des regex (ex. le "+" de "HUBER+SUHNER")
+function echapperRegex(texte: string): string {
+  return texte.replace(/[.*+?^${}()|[\]\\]/g, '\\$&');
+}
+
+// Vrai si la valeur apparaît comme mot entier : "Tunis" n'est PAS trouvé dans "Tunisia"
+function presenteDansTexte(valeur: string, texte: string): boolean {
+  const motif = new RegExp(`(?<![a-z0-9])${echapperRegex(pourRecherche(valeur))}(?![a-z0-9])`);
+  return motif.test(pourRecherche(texte));
+}
+
+// Vérification d'ancrage : une valeur absente du texte source a été inventée -> null
+function ancreeDansTexte(valeur: string | null, texte: string): string | null {
+  const nettoye = texteOuNull(valeur);
+  return nettoye !== null && presenteDansTexte(nettoye, texte) ? nettoye : null;
+}
+
 // Règles métier : aucune IA ici, donc 100 % testable
 export function normaliserExtraction(brut: ExtractionBrute, texte: string): OffrePreRemplie {
   const duree = brut.duree_mois;
@@ -45,11 +71,11 @@ export function normaliserExtraction(brut: ExtractionBrute, texte: string): Offr
 
   return {
     titre: brut.titre.trim(),
-    entreprise: texteOuNull(brut.entreprise),
+    entreprise: ancreeDansTexte(brut.entreprise, texte),
     description: texte.trim(),
     type: brut.mode,
     duree: duree !== null && DUREES_AUTORISEES.includes(duree) ? duree : null,
-    ville: texteOuNull(brut.ville),
+    ville: ancreeDansTexte(brut.ville, texte),
     competences: [...new Set(competences)],
     dateLimite: brut.date_limite && FORMAT_DATE.test(brut.date_limite) ? brut.date_limite : null,
   };
