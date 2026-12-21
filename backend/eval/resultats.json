@@ -1,15 +1,15 @@
 {
-  "date": "2026-12-21T16:42:20.336Z",
+  "date": "2026-12-21T18:29:38.923Z",
   "resume": {
-    "champsCorrects": "52/54",
-    "exactitude": "96 %",
+    "champsCorrects": "53/54",
+    "exactitude": "98 %",
     "rappelCompetences": "74 %",
-    "tempsMoyen": "26 s"
+    "tempsMoyen": "27 s"
   },
   "detail": [
     {
       "offre": "01",
-      "temps (s)": 48,
+      "temps (s)": 47,
       "entreprise": "OK",
       "ville": "OK",
       "type": "—",
@@ -39,8 +39,8 @@
     },
     {
       "offre": "04",
-      "temps (s)": 17,
-      "entreprise": "KO (null)",
+      "temps (s)": 28,
+      "entreprise": "OK",
       "ville": "OK",
       "type": "—",
       "duree": "OK",
@@ -49,7 +49,7 @@
     },
     {
       "offre": "05",
-      "temps (s)": 26,
+      "temps (s)": 27,
       "entreprise": "OK",
       "ville": "OK",
       "type": "—",
@@ -59,7 +59,7 @@
     },
     {
       "offre": "06",
-      "temps (s)": 18,
+      "temps (s)": 19,
       "entreprise": "OK",
       "ville": "OK",
       "type": "—",
@@ -69,7 +69,7 @@
     },
     {
       "offre": "07",
-      "temps (s)": 45,
+      "temps (s)": 46,
       "entreprise": "OK",
       "ville": "OK",
       "type": "OK",
@@ -109,7 +109,7 @@
     },
     {
       "offre": "11",
-      "temps (s)": 18,
+      "temps (s)": 19,
       "entreprise": "OK",
       "ville": "OK",
       "type": "OK",

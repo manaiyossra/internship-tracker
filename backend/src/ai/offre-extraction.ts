@@ -57,8 +57,8 @@ function presenteDansTexte(valeur: string, texte: string): boolean {
 }
 
 // Vérification d'ancrage : une valeur absente du texte source a été inventée -> null
-function ancreeDansTexte(valeur: string | null, texte: string): string | null {
-  const nettoye = texteOuNull(valeur);
+export function ancreeDansTexte(valeur: string | null, texte: string): string | null {
+    const nettoye = texteOuNull(valeur);
   return nettoye !== null && presenteDansTexte(nettoye, texte) ? nettoye : null;
 }
 
