@@ -1,0 +1,57 @@
+Vos Challenges
+
+En collaboration avec les équipes interes, votre mission, en tant que Stagiaire PFE - IA : Concevoir un socle de données prêt pour l'IA F/H consiste à :
+    - Cartographier les sources de données structurées (SQL, Excel, Dataverse, ERP/CRM) et non structurées (Word/PDF, SharePoint, e-mails, tickets).
+    - Concevoir les modèles de données et flux ETL/ELT : extraction, nettoyage, normalisation et enrichissement.
+    - Préparer les données non structurées pour l'IA : extraction, traitement, chunking et gestion des versions.
+    - Construire l'indexation RAG : embeddings, stockage vectoriel, métadonnées et mises à jour.
+    - Évaluer la préparation des données Microsoft 365 : oversharing SharePoint, confidentialité et droits d'accès.
+    - Protéger les données personnelles : minimisation, pseudonymisation/anonymisation et localisation.
+    - Évaluer les solutions IA pour l'extraction, la classification et le résumé, et recommander le socle logiciel adapté.
+    - Mesurer la qualité des données : complétude, doublons et fraîcheur, et documenter l'architecture.
+    - Réaliser la démarche académique du PFE : état de l'art, problématique, mémoire et soutenance.
+Livrables attendus
+    - Cartographie des sources et dictionnaire de données.
+    - Pipeline d'ingestion et d'indexation documenté et réutilisable.
+    - Diagnostic Microsoft 365 et rapport de qualité des données.
+Votre Profil
+
+Données
+    - SQL et modélisation de données relationnelle/dimensionnelle.
+    - Formats CSV, JSON, Parquet, XML et manipulation de données avec Python/pandas.
+    - Principes ETL/ELT et qualité des données.
+IA & RAG
+    - RAG : embeddings, chunking et indexation vectorielle.
+    - Notions de LLM et usages appliqués aux données.
+Gouvernance & protection des données
+    - Gouvernance Microsoft 365 : SharePoint, étiquettes de confidentialité, Microsoft Purview.
+    - RGPD : minimisation, pseudonymisation, anonymisation et localisation des données.
+    - Sécurité des agents IA : injection de prompt et risques de fuite de données.
+    - Notions d'IA responsable et de l'AI Act européen.
+Environnement technique
+    - Notions de cloud, idéalement Microsoft Azure.
+    - Git et bonnes pratiques de documentation.
+Formation & savoir-être
+    - Dernière année d'école d'ingénieur ou Master en Data, Informatique ou IA.
+    - Rigueur, esprit de synthèse et capacité à vulgariser des sujets techniques.
+Compétences appréciées
+    - Microsoft Fabric, Azure Data Factory, Databricks.
+    - Azure AI Search et Azure AI Document Intelligence.
+    - Connecteurs Copilot et Dataverse.
+    - Power BI et notions de graphes de connaissances.
+    - Certification Microsoft Data ou IA appréciée.
+Votre environnement de travail
+
+A propos de KPMG :
+    - KPMG Tunisie offre de nombreuses opportunités d'évolution au sein du réseau grâce à la politique de mobilité France Maghreb & Afrique Subsaharienne
+    - Un accès à un environnement multiculturel
+    - Des projets d'envergure et environnement international 
+    - Un mode de travail hybride sur le marché local et sur les marchés voisins 
+    - Un accès à la formation KPMG Academy
+Modalités de travail :
+    - Localisation : Tunis - Lac III
+    - Type de contrat : CDI
+    - Date de début prévue : 01/02/2027
+    - Mode travail : Hybride
+    - Tous nos postes sont ouverts aux personnes en situation de handicap.
+N'attendez plus, rejoignez un environnement de travail de qualité où le sens du collectif est clé.

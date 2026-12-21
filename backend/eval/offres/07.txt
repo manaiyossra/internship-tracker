@@ -1,0 +1,103 @@
+Stage Ingénieur(e) Mécanique - Développement et Tests de Prototype
+Sousse, Tunisie | Sur site | Stage rémunéré et conventionné | Début immédiat
+
+À propos d'Einsen
+Einsen Innovations développe une nouvelle génération de technologies automatisées pour l'entretien des vêtements, appuyée sur l'ingénierie mécanique, la thermodynamique et la conception de systèmes physiques. Après plusieurs années de développement et la réalisation de plusieurs prototypes, Einsen entre aujourd'hui dans une phase avancée de validation et d'industrialisation de son produit. Nous recherchons un(e) stagiaire ingénieur(e) en mécanique pour rejoindre notre équipe à Sousse et participer directement au développement et aux essais mécaniques de notre dernier prototype.
+
+Le poste
+Il s'agit d'un stage très pratique et orienté génie mécanique. Vous travaillerez directement sur le prototype physique afin de tester son comportement mécanique, analyser les résultats et contribuer à l'amélioration des assemblages et mécanismes. Vous participerez à un cycle d'amélioration continue :
+Tester → Mesurer → Analyser → Modifier → Retester
+Vos principales missions seront :
+    - Réaliser des essais structurés sur le prototype Phase 2A.
+    - Mesurer et documenter les performances mécaniques, les efforts, les jeux, l'alignement et le déplacement des vêtements.
+    - Analyser les résultats des essais et identifier les sources de variation, d'usure ou de frottement.
+    - Diagnostiquer les défaillances mécaniques (alignement, guidage, tension, fixation, transmission, déformation).
+    - Régler, monter, démonter et tester les rouleaux, guidages, transmissions, bâtis et autres composants mécaniques.
+    - Proposer et réaliser des modifications mécaniques ou d'assemblage pour corriger les défauts observés.
+    - Comparer les performances obtenues avec différentes configurations mécaniques ou géométriques.
+    - Documenter rigoureusement les essais, les modifications apportées et leurs conclusions.
+L'objectif n'est pas simplement de déterminer si le système fonctionne, mais de comprendre pourquoi il fonctionne, pourquoi il échoue mécaniquement et comment le fiabiliser.
+
+Profil recherché
+Nous recherchons principalement des étudiants en :
+    - Génie mécanique
+    - Conception mécanique / Industrialisation
+    - Génie électromécanique
+    - Formation d'ingénieur dans un domaine mécanique similaire
+Nous recherchons une personne qui possède :
+    - Un réel intérêt pour la mécanique pratique, l'atelier et les prototypes physiques.
+    - Une bonne compréhension des mécanismes, transmissions, liaisons, tolérances et assemblages.
+    - De solides capacités d'analyse et de résolution de problèmes mécaniques.
+    - Une bonne maîtrise d'Excel et de l'analyse de données expérimentales.
+    - Une grande attention aux détails et rigueur dans la documentation technique.
+    - Une approche méthodique des essais et des expérimentations.
+    - La capacité à travailler de manière autonome.
+Une expérience avec la CAO (SolidWorks, Fusion 360, CATIA, etc.), l'impression 3D, l'usinage ou le montage de prototypes mécaniques constitue un fort avantage.
+
+Ce que vous allez apprendre
+Vous travaillerez directement sur un produit matériel réel à un stade critique de son développement. Vous développerez une expérience pratique en :
+    - Conception et amélioration de systèmes mécaniques
+    - Tests et validation de prototypes physiques
+    - Analyse des contraintes, jeux, alignements et guidages
+    - Mise au point d'assemblages et de composants mécaniques
+    - Expérimentation et analyse de données
+    - Diagnostic et résolution de problèmes mécaniques
+    - Documentation technique
+    - Préparation à l'industrialisation de produits
+Votre travail contribuera directement à l'amélioration de la technologie Einsen et à la préparation de la prochaine génération du prototype.
+
+Candidature
+Merci de nous transmettre votre CV ainsi qu'une courte présentation expliquant votre intérêt pour le stage. Nous vous encourageons fortement à joindre des exemples de projets mécaniques, de conception CAO, de fabrication ou de prototypes sur lesquels vous avez travaillé. Nous souhaitons surtout voir ce que vous avez réellement conçu, fabriqué, assemblé, testé ou résolu.
+
+Mechanical Engineering Intern - Prototype Development & Testing
+Sousse, Tunisia | On-site | Paid & Accredited Internship | Immediate Start
+
+About Einsen
+Einsen Innovations is developing a next-generation automated garment care technology built around mechanical engineering, thermodynamics, and physical hardware design. Following the development of multiple prototypes and a successful Kickstarter campaign, we are now working towards the next stage of product validation and industrialisation. We are looking for a Mechanical Engineering Intern to join our team in Sousse and work directly on the mechanical development and testing of our latest prototype.
+
+The Role
+This is a hands-on mechanical engineering position. You will work directly with the physical prototype, carrying out mechanical tests, analysing results, and helping us improve mechanisms, sub-assemblies, and hardware reliability. You will be involved in a continuous improvement cycle:
+Test → Measure → Analyse → Modify → Retest
+Your work will include:
+    - Conducting structured mechanical tests on the Phase 2A prototype.
+    - Measuring and documenting mechanical performance, forces, clearances, alignment, and garment movement.
+    - Analysing test results and identifying sources of variation, wear, binding, or friction.
+    - Investigating mechanical failures (misalignment, guiding, tensioning, fastening, transmission, or structural deflection).
+    - Adjusting, assembling, disassembling, and testing rollers, guides, drives, frames, and other mechanical components.
+    - Implementing mechanical or assembly modifications to address observed issues.
+    - Comparing performance across different mechanical configurations and setups.
+    - Documenting test procedures, hardware changes, and engineering conclusions.
+The objective is not simply to identify whether something works, but to understand why it works, why it fails mechanically, and how it can be improved.
+
+Who We're Looking For
+We are particularly interested in students studying:
+    - Mechanical Engineering
+    - Mechanical Design / Product Industrialisation
+    - Electromechanical Engineering
+    - Related mechanical engineering disciplines
+You should have:
+    - A strong interest in hands-on mechanical engineering, workshop work, and physical prototypes.
+    - A solid understanding of mechanisms, power transmission, fits and tolerances, and mechanical assemblies.
+    - Strong analytical and mechanical problem-solving skills.
+    - Familiarity with Excel and working with experimental data.
+    - Strong attention to detail and technical documentation skills.
+    - The ability to work methodically and independently.
+Experience with CAD (such as SolidWorks, Fusion 360, or CATIA), 3D printing, machining, or building mechanical prototypes is a strong advantage.
+
+What You'll Gain
+You will work directly on a real hardware product during a critical stage of its development. You will gain practical experience in:
+    - Mechanical system design and refinement
+    - Physical prototype testing and validation
+    - Alignment, clearance, guiding, and load/wear evaluation
+    - Mechanical assembly and component tuning
+    - Experimental testing and data analysis
+    - Mechanical troubleshooting
+    - Technical documentation
+    - Product development and industrialisation
+This is an opportunity to contribute directly to the mechanical maturation of Einsen's technology rather than simply observe an engineering process.
+
+Apply
+Please submit your CV and a short explanation of your interest in the role. We strongly encourage you to include mechanical, CAD, fabrication, or prototype projects you have built or worked on. We want to see what you have actually designed, built, assembled, tested, or solved.
+Paid and accredited internship. Immediate start. Based in Sousse, Tunisia.
+Industry: Appliances, Electrical, and Electronics Manufacturing
+    - Employment Type: Full-time

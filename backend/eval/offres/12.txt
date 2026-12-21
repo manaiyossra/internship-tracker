@@ -1,0 +1,22 @@
+End-of-Studies Internship (PFE) – Cloud & DevOps Engineer
+
+Bluefin Data Systems builds data pipelines and cloud infrastructure for logistics companies across Europe and North Africa.
+
+About the internship
+- Location: Fully remote (Tunisia-based candidates)
+- Duration: 6 months, starting February 2027
+- Application deadline: January 20, 2027
+
+What you will do
+- Automate infrastructure provisioning on AWS with Terraform
+- Containerize services with Docker and deploy them on Kubernetes using Helm charts
+- Build CI/CD pipelines with GitLab CI
+- Set up monitoring dashboards with Prometheus and Grafana
+- Write Bash and Python automation scripts
+
+Who you are
+- Final-year engineering student in computer science, networks or cloud computing
+- Comfortable with Linux system administration
+- Good written English
+
+Interested? Send your resume to [contact] before the deadline.

@@ -1,0 +1,23 @@
+🚀 Stage PFE – Développeur(se) Full-Stack JavaScript | NovaStack Labs
+
+NovaStack Labs est une jeune entreprise tunisienne qui développe des plateformes SaaS de gestion de projets pour les PME.
+
+📍 Lieu : Sfax
+🏢 Mode de travail : présentiel (bureaux au centre-ville)
+⏳ Durée : 4 mois
+📅 Date limite de candidature : 31/01/2027
+
+🎯 Votre mission
+- Développer de nouvelles fonctionnalités sur notre application web (React + TypeScript côté front, Node.js / NestJS côté back)
+- Concevoir des API REST documentées avec Swagger
+- Écrire des tests automatisés (Jest, Playwright)
+- Participer à la mise en place de la CI/CD avec GitHub Actions et Docker
+
+👤 Profil recherché
+- Étudiant(e) en dernière année d'école d'ingénieurs en informatique
+- Bonnes bases en React, TypeScript et MongoDB
+- Curiosité, autonomie et esprit d'équipe
+
+#stage #PFE #fullstack #react #nestjs #sfax
+
+📩 Envoyez votre CV à [contact] avec l'objet « PFE Full-Stack 2027 ».

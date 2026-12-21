@@ -1,0 +1,177 @@
+{
+  "01": {
+    "_note": "Linedata : campagne PFE générale. Aucune ville, aucun mode, aucune durée ni date limite écrits. Mode non évalué (absent de l'offre).",
+    "entreprise": "Linedata",
+    "ville": null,
+    "duree": null,
+    "dateLimite": null,
+    "competences": [
+      "Machine Learning",
+      "NLP",
+      "Cloud",
+      "DevOps",
+      "Microservices"
+    ]
+  },
+  "02": {
+    "_note": "KPMG. Piège : 01/02/2027 est la date de DÉBUT, pas une date limite. Durée non écrite.",
+    "entreprise": "KPMG",
+    "ville": "Tunis",
+    "type": "hybride",
+    "duree": null,
+    "dateLimite": null,
+    "competences": [
+      "SQL",
+      "Python",
+      "pandas",
+      "RAG",
+      "LLM",
+      "Azure",
+      "Power BI"
+    ]
+  },
+  "03": {
+    "_note": "Devoteam (Devoteam Digital Impulse). Offre RH, pas technique. Mode non évalué.",
+    "entreprise": "Devoteam",
+    "ville": null,
+    "duree": null,
+    "dateLimite": null,
+    "competences": [
+      "Ressources humaines"
+    ]
+  },
+  "04": {
+    "_note": "HUBER+SUHNER, en anglais. Mode non évalué.",
+    "entreprise": "HUBER+SUHNER",
+    "ville": "Sousse",
+    "duree": null,
+    "dateLimite": null,
+    "competences": [
+      "Web scraping",
+      "Data engineering",
+      "Analytics"
+    ]
+  },
+  "05": {
+    "_note": "Medius, en anglais. Pays seulement (Tunisia), pas de ville. Mode non évalué.",
+    "entreprise": "Medius",
+    "ville": null,
+    "duree": 6,
+    "dateLimite": null,
+    "competences": [
+      ".NET Core",
+      "REST API"
+    ]
+  },
+  "06": {
+    "_note": "Navitrends. Durée « 4 à 6 mois » : ambiguë, donc non évaluée. Mode non écrit explicitement, non évalué.",
+    "entreprise": "Navitrends",
+    "ville": "Ariana",
+    "dateLimite": null,
+    "competences": [
+      "Odoo",
+      "Comptabilité",
+      "Fiscalité"
+    ]
+  },
+  "07": {
+    "_note": "Einsen (Einsen Innovations), offre bilingue FR/EN. « Sur site » = présentiel.",
+    "entreprise": "Einsen",
+    "ville": "Sousse",
+    "type": "presentiel",
+    "duree": null,
+    "dateLimite": null,
+    "competences": [
+      "SolidWorks",
+      "Fusion 360",
+      "CATIA",
+      "Excel"
+    ]
+  },
+  "08": {
+    "_note": "Deloitte : le nom n'apparaît que dans la présentation, pas dans un champ « Entreprise ». « Ouverts au télétravail » = distanciel.",
+    "entreprise": "Deloitte",
+    "ville": null,
+    "type": "distanciel",
+    "duree": null,
+    "dateLimite": null,
+    "competences": [
+      "Python",
+      "Machine Learning",
+      "LLM",
+      "RAG"
+    ]
+  },
+  "09": {
+    "_note": "HPE, en anglais. Les deux noms sont acceptés. Pays seulement (#tunisia), pas de ville.",
+    "entreprise": [
+      "Hewlett Packard Enterprise",
+      "HPE"
+    ],
+    "ville": null,
+    "type": "hybride",
+    "duree": 6,
+    "dateLimite": null,
+    "competences": [
+      "Python",
+      "Linux",
+      "Ansible",
+      "NoSQL",
+      "Cloud",
+      "LLM"
+    ]
+  },
+  "10": {
+    "_note": "Kamka IT, en anglais. « Min. 2 months » = 2 mois. Hybride 80 % remote.",
+    "entreprise": "Kamka IT",
+    "ville": "Tunis",
+    "type": "hybride",
+    "duree": 2,
+    "dateLimite": null,
+    "competences": [
+      "Marketing digital",
+      "Réseaux sociaux"
+    ]
+  },
+  "11": {
+    "_note": "Offre FICTIVE (inventée pour l'évaluation). Durée 4 mois : hors 1/2/6, donc null après normalisation. Date au format JJ/MM/AAAA à convertir.",
+    "entreprise": "NovaStack Labs",
+    "ville": "Sfax",
+    "type": "presentiel",
+    "duree": null,
+    "dateLimite": "2027-01-31",
+    "competences": [
+      "React",
+      "TypeScript",
+      "Node.js",
+      "NestJS",
+      "Swagger",
+      "Jest",
+      "Playwright",
+      "GitHub Actions",
+      "Docker",
+      "MongoDB"
+    ]
+  },
+  "12": {
+    "_note": "Offre FICTIVE, en anglais. Date en toutes lettres (January 20, 2027) à convertir. Fully remote = distanciel, sans ville.",
+    "entreprise": "Bluefin Data Systems",
+    "ville": null,
+    "type": "distanciel",
+    "duree": 6,
+    "dateLimite": "2027-01-20",
+    "competences": [
+      "AWS",
+      "Terraform",
+      "Docker",
+      "Kubernetes",
+      "Helm",
+      "GitLab CI",
+      "Prometheus",
+      "Grafana",
+      "Bash",
+      "Python",
+      "Linux"
+    ]
+  }
+}

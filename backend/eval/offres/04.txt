@@ -1,0 +1,48 @@
+HUBER+SUHNER is part of the vital infrastructure keeping business and society connected. Rooted in Swiss engineering and shaped by innovation, our power and data connectivity solutions are built to drive progress and perform for customers around the world, today and beyond.
+
+Company Description
+
+HUBER+SUHNER is part of the vital infrastructure keeping business and society connected.
+
+We use decades of expertise to create customised connectivity solutions - always with an attention to quality rooted in our Swiss engineering heritage. We are leaders and pioneers, continuously evolving and innovating to anticipate future needs and opportunities.
+
+Customers around the world count on HUBER+SUHNER for technology that drives progress and is built to perform, today and beyond.
+
+Job Description
+
+Project Title
+
+Development of a scrap mangement application
+
+Problem
+
+Product information from multiple websites is collected manually, which is time-consuming, error-prone, and difficult to maintain.
+
+Project Description
+
+The project combines web scraping, automation, data engineering, analytics, and software development. It addresses real business challenges related to market monitoring and competitive intelligence.
+
+This project improves scrap tracking and analysis, enabling better waste control, cost reduction, and process optimization through a centralized digital solution.
+
+Delivrables
+
+Operational Scrap Management Application
+    - Automated Scrap Tracking Process
+    - Scrap Monitoring Dashboard
+    - Centralized Scrap Database
+    - Scrap Analytics and Reporting Tools
+Qualifications
+    - Fluent in English.
+    - Information Systems / Data Analytics Engineering Student
+    - Excellent communication and teamwork abilities
+    - Strong analytical and problem-solving skills
+    - Autonomous, organized, and proactive approach
+Additional Information
+
+Location
+    - Sousse
+Connecting - today and beyond
+
+Addressing people's needs to be mobile, stay in touch, and feel safe, our technology enables power and data transmission for communication networks, trains and electric vehicles, aerospace and defence systems, industrial applications, and much more. We use decades of expertise to create customised connectivity solutions - always with an attention to quality rooted in our Swiss engineering heritage. We are leaders and pioneers, continuously evolving and innovating to anticipate future needs and opportunities.
+
+As part of our international team, you will work on meaningful challenges, collaborate across cultures and disciplines, and help develop solutions for tomorrow's world. Your expertise, ideas, and commitment will contribute to innovations that make a difference for our customers, our communities, and future generations.

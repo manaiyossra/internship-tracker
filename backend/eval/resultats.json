@@ -1,0 +1,131 @@
+{
+  "date": "2026-12-21T15:35:09.371Z",
+  "resume": {
+    "champsCorrects": "51/54",
+    "exactitude": "94 %",
+    "rappelCompetences": "74 %",
+    "tempsMoyen": "20 s"
+  },
+  "detail": [
+    {
+      "offre": "01",
+      "temps (s)": 40,
+      "entreprise": "OK",
+      "ville": "OK",
+      "type": "—",
+      "duree": "OK",
+      "dateLimite": "OK",
+      "compétences": "5/5"
+    },
+    {
+      "offre": "02",
+      "temps (s)": 23,
+      "entreprise": "OK",
+      "ville": "OK",
+      "type": "OK",
+      "duree": "OK",
+      "dateLimite": "OK",
+      "compétences": "6/7"
+    },
+    {
+      "offre": "03",
+      "temps (s)": 12,
+      "entreprise": "OK",
+      "ville": "OK",
+      "type": "—",
+      "duree": "OK",
+      "dateLimite": "OK",
+      "compétences": "0/1"
+    },
+    {
+      "offre": "04",
+      "temps (s)": 14,
+      "entreprise": "KO (null)",
+      "ville": "OK",
+      "type": "—",
+      "duree": "OK",
+      "dateLimite": "OK",
+      "compétences": "3/3"
+    },
+    {
+      "offre": "05",
+      "temps (s)": 19,
+      "entreprise": "OK",
+      "ville": "KO (\"Tunis\")",
+      "type": "—",
+      "duree": "OK",
+      "dateLimite": "OK",
+      "compétences": "2/2"
+    },
+    {
+      "offre": "06",
+      "temps (s)": 15,
+      "entreprise": "OK",
+      "ville": "OK",
+      "type": "—",
+      "duree": "—",
+      "dateLimite": "OK",
+      "compétences": "3/3"
+    },
+    {
+      "offre": "07",
+      "temps (s)": 33,
+      "entreprise": "OK",
+      "ville": "OK",
+      "type": "OK",
+      "duree": "OK",
+      "dateLimite": "OK",
+      "compétences": "0/4"
+    },
+    {
+      "offre": "08",
+      "temps (s)": 17,
+      "entreprise": "OK",
+      "ville": "OK",
+      "type": "KO (\"presentiel\")",
+      "duree": "OK",
+      "dateLimite": "OK",
+      "compétences": "3/4"
+    },
+    {
+      "offre": "09",
+      "temps (s)": 29,
+      "entreprise": "OK",
+      "ville": "OK",
+      "type": "OK",
+      "duree": "OK",
+      "dateLimite": "OK",
+      "compétences": "6/6"
+    },
+    {
+      "offre": "10",
+      "temps (s)": 13,
+      "entreprise": "OK",
+      "ville": "OK",
+      "type": "OK",
+      "duree": "OK",
+      "dateLimite": "OK",
+      "compétences": "1/2"
+    },
+    {
+      "offre": "11",
+      "temps (s)": 16,
+      "entreprise": "OK",
+      "ville": "OK",
+      "type": "OK",
+      "duree": "OK",
+      "dateLimite": "OK",
+      "compétences": "9/10"
+    },
+    {
+      "offre": "12",
+      "temps (s)": 15,
+      "entreprise": "OK",
+      "ville": "OK",
+      "type": "OK",
+      "duree": "OK",
+      "dateLimite": "OK",
+      "compétences": "9/11"
+    }
+  ]
+}

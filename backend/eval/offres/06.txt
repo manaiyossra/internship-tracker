@@ -1,0 +1,29 @@
+Navitrends recrute un(e) stagiaire PFE en mastère comptabilité pour rejoindre son équipe à l'Ariana.
+
+📌 Sujet du PFE
+Paramétrage, adaptation et validation du module Comptabilité d'Odoo selon le cadre comptable et fiscal tunisien.
+
+📌 Vos missions
+- Analyser le plan comptable et les paramétrages d'Odoo au regard du Système Comptable des Entreprises (SCE)
+- Configurer et tester la fiscalité tunisienne : TVA, FODEC, droit de timbre, retenues à la source
+- Contribuer à la production des états financiers conformes aux normes comptables tunisiennes
+- Formaliser les procédures de saisie, de rapprochement et de clôture
+- Étudier l'intégration des obligations récentes, comme la facturation électronique
+- Réaliser des tests sur des cas réels et rédiger la documentation utilisateur
+
+📌 Profil recherché
+- Étudiant(e) en mastère Comptabilité, CCA ou Comptabilité-Contrôle-Audit, en année de PFE
+- Expérience de stage obligatoire en cabinet d'expertise comptable
+- Bonne maîtrise de la fiscalité tunisienne (TVA, retenue à la source, IS)
+- Rigueur, esprit d'analyse et aisance rédactionnelle
+- Atout : connaissance d'un ERP ou d'un logiciel comptable (Odoo n'est pas exigé, une formation est prévue)
+
+📌 Ce que nous offrons
+- Un sujet concret et d'actualité, à la croisée de la comptabilité et du digital
+- Un encadrement professionnel tout au long du stage
+- Une montée en compétences sur Odoo, très recherché sur le marché
+
+📌 Durée : [4 à 6 mois] - Démarrage : dès que possible
+📌 Lieu : Ariana
+
+📌 Envoyez votre CV et une courte lettre de motivation à [adresse e-mail], avec l'objet « PFE Comptabilité Odoo », ou postulez en message privé.
