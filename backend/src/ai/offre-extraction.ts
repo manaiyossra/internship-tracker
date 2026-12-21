@@ -28,17 +28,29 @@ export interface OffrePreRemplie {
 const DUREES_AUTORISEES = [1, 2, 6];
 const FORMAT_DATE = /^\d{4}-\d{2}-\d{2}$/;
 
+// Textes que le LLM renvoie parfois au lieu d'une vraie valeur null
+const VALEURS_VIDES = ['', 'null', 'none', 'n/a', 'non précisé', 'non spécifié', 'inconnu'];
+
+function texteOuNull(valeur: string | null): string | null {
+  const nettoye = valeur?.trim() ?? '';
+  return VALEURS_VIDES.includes(nettoye.toLowerCase()) ? null : nettoye;
+}
+
 // Règles métier : aucune IA ici, donc 100 % testable
 export function normaliserExtraction(brut: ExtractionBrute, texte: string): OffrePreRemplie {
   const duree = brut.duree_mois;
+  const competences = brut.competences
+    .map(texteOuNull)
+    .filter((c): c is string => c !== null);
+
   return {
     titre: brut.titre.trim(),
-    entreprise: brut.entreprise?.trim() || null,
+    entreprise: texteOuNull(brut.entreprise),
     description: texte.trim(),
     type: brut.mode,
     duree: duree !== null && DUREES_AUTORISEES.includes(duree) ? duree : null,
-    ville: brut.ville?.trim() || null,
-    competences: [...new Set(brut.competences.map((c) => c.trim()).filter(Boolean))],
+    ville: texteOuNull(brut.ville),
+    competences: [...new Set(competences)],
     dateLimite: brut.date_limite && FORMAT_DATE.test(brut.date_limite) ? brut.date_limite : null,
   };
 }

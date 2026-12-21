@@ -40,4 +40,13 @@ describe('normaliserExtraction', () => {
     );
     expect(resultat.competences).toEqual(['Docker', 'AWS']);
   });
+
+    it('convertit le texte "null" renvoyé par le LLM en vraie valeur null', () => {
+    const resultat = normaliserExtraction(
+      { ...reponseLLM, entreprise: 'null', ville: ' NULL ' },
+      texte,
+    );
+    expect(resultat.entreprise).toBeNull();
+    expect(resultat.ville).toBeNull();
+  });
 });
